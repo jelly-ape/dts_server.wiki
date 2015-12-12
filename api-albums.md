@@ -1,3 +1,5 @@
+# 获取写真集信息 API (albums)
+
 ### 1. 地址
 
 `/api/v1/albums`
