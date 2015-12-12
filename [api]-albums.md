@@ -13,23 +13,27 @@
 
 ```json
 {
-status: "success",
+    status: "success",
     data: {
-        press: "YS-Web",
-        photos: [
+        albums: [
             {
-                url: "http://7xod68.com1.z0.glb.clouddn.com/YS-Web/Vol.646/010.jpg",
-                id: "565edd337c345a177bfa5927"
+                name: "Vol.665-Gカップはにかみ美少女入学!!",    ,
+                models: [
+                    "片濑美月"
+                ],
+                cover_url: "http://7xod68.com1.z0.glb.clouddn.com/YS-Web/Vol.665/000.jpg",
+                press: "YS-Web"
             },
             {
-                url: "http://7xod68.com1.z0.glb.clouddn.com/YS-Web/Vol.646/011.jpg",
-                id: "565edd337c345a177bfa5928"
+                name: "Vol.664-天使の繭",
+                models: [
+                    "山口まゆ"
+                ],
+                cover_url: "http://7xod68.com1.z0.glb.clouddn.com/YS-Web/Vol.664/000.jpg",
+                press: "YS-Web"
             }
         ],
-        album_name: "Vol.646",
-        models: [
-            "松川佑依子"
-        ]
-    }
+        last_id: "565ee3e17c345a1983aefc48"
+        }
 }
 ```
